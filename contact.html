@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご予約・お問い合わせ | MIDORI RETREAT</title>
+  <meta name="description" content="MIDORI RETREATへのご予約・お問い合わせ。日帰り健診プランから2泊3日プレミアムリトリートまで、ご希望のプランを選んでお申し込みください。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div id="page-loader">
+    <div class="loader-leaf"></div>
+    <p class="loader-text">MIDORI RETREAT</p>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="index.html">トップ</a></li>
+      <li><a href="about.html">施設案内</a></li>
+      <li><a href="service.html">プラン</a></li>
+      <li><a href="contact.html">ご予約</a></li>
+    </ul>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <span class="nav-logo-main">MIDORI RETREAT</span>
+          <span class="nav-logo-sub">Natural Health &amp; Stay</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="about.html">施設案内</a></li>
+          <li><a href="service.html">プラン</a></li>
+          <li><a href="contact.html">ご予約</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-gold nav-cta">ご予約はこちら</a>
+        <div class="hamburger" role="button" aria-label="メニュー">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">トップ</a>
+        <span>/</span>
+        <span>ご予約</span>
+      </div>
+      <h1>ご予約・<span style="background: var(--accent-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">お問い合わせ</span></h1>
+      <p>ご希望のプランやご滞在日をご入力ください。スタッフより3営業日以内にご連絡いたします。</p>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="reserve-grid">
+
+        <!-- Info Column -->
+        <div class="reserve-info reveal-left">
+          <h3>ご予約の流れ</h3>
+          <div class="reserve-info-items">
+            <div class="reserve-info-item">
+              <div class="reserve-info-icon">&#128221;</div>
+              <div>
+                <h4>STEP 1</h4>
+                <p>フォームよりご希望内容をお送りください</p>
+              </div>
+            </div>
+            <div class="reserve-info-item">
+              <div class="reserve-info-icon">&#128222;</div>
+              <div>
+                <h4>STEP 2</h4>
+                <p>スタッフより3営業日以内にメールまたは電話でご連絡</p>
+              </div>
+            </div>
+            <div class="reserve-info-item">
+              <div class="reserve-info-icon">&#128204;</div>
+              <div>
+                <h4>STEP 3</h4>
+                <p>プランの詳細確認・日程調整のうえ、ご予約確定</p>
+              </div>
+            </div>
+            <div class="reserve-info-item">
+              <div class="reserve-info-icon">&#127810;</div>
+              <div>
+                <h4>STEP 4</h4>
+                <p>事前アンケート・健康情報をご記入いただき、当日お越しください</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reserve-note" style="margin-top: 40px;">
+            <p>&#9743; <strong style="color: var(--text-primary);">お電話でのご相談</strong><br>
+            000-000-0000<br>
+            受付時間：平日 9:00〜18:00</p>
+          </div>
+
+          <div class="reserve-note">
+            <p>&#9993; <strong style="color: var(--text-primary);">メールでのご相談</strong><br>
+            24時間受付（返信は営業時間内）</p>
+          </div>
+
+          <div class="reserve-note">
+            <p style="font-size: 0.82rem;">&#128161; <strong style="color: var(--text-primary);">キャンセルポリシー</strong><br>
+            7日前まで無料 / 3〜6日前：30% / 2日前〜前日：50% / 当日：100%</p>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div class="form-wrapper reveal-right">
+          <h3>ご予約申込フォーム</h3>
+
+          <!--
+            【Formspree セットアップ手順】
+            1. https://formspree.io でアカウントを作成（無料）
+            2. 「New Form」を作成 → 送信先メールを受信用のメールアドレスに設定
+            3. 発行されたフォームIDを下記 action の YOUR_FORM_ID に置き換え
+               例: action="https://formspree.io/f/abcde123"
+          -->
+          <form id="reserve-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+
+            <input type="hidden" name="_subject" value="【MIDORI RETREAT】新しいご予約リクエストが届きました">
+            <input type="text" name="_gotcha" style="display:none">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">お名前<span class="required">*</span></label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="山田 花子" required>
+              </div>
+              <div class="form-group">
+                <label for="name_kana">フリガナ</label>
+                <input type="text" id="name_kana" name="name_kana" class="form-control" placeholder="ヤマダ ハナコ">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">メールアドレス<span class="required">*</span></label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="example@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">電話番号<span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="090-0000-0000" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="plan">ご希望プラン<span class="required">*</span></label>
+              <select id="plan" name="plan" class="form-control" required>
+                <option value="" disabled selected>プランを選択してください</option>
+                <option value="日帰り健診プラン（¥38,000〜）">日帰り健診プラン（¥38,000〜）</option>
+                <option value="1泊2日 ウェルネスプラン（¥68,000〜）">1泊2日 ウェルネスプラン（¥68,000〜）</option>
+                <option value="2泊3日 プレミアムリトリート（¥120,000〜）">2泊3日 プレミアムリトリート（¥120,000〜）</option>
+                <option value="まだ決まっていない・相談したい">まだ決まっていない・相談したい</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkin">ご希望チェックイン日<span class="required">*</span></label>
+                <input type="date" id="checkin" name="checkin" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="guests">ご人数<span class="required">*</span></label>
+                <select id="guests" name="guests" class="form-control" required>
+                  <option value="" disabled selected>人数を選択</option>
+                  <option value="1名">1名</option>
+                  <option value="2名">2名</option>
+                  <option value="3名">3名</option>
+                  <option value="4名以上">4名以上</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="room">ご希望客室タイプ</label>
+              <select id="room" name="room" class="form-control">
+                <option value="" disabled selected>客室タイプを選択（任意）</option>
+                <option value="スタンダードルーム">スタンダードルーム</option>
+                <option value="フォレストスイート">フォレストスイート</option>
+                <option value="プレミアムヴィラ">プレミアムヴィラ（個室温泉付）</option>
+                <option value="おまかせ">おまかせ</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="health_note">既往症・アレルギー・服薬情報</label>
+              <input type="text" id="health_note" name="health_note" class="form-control" placeholder="例：高血圧のため降圧剤服用中 / 花粉症あり">
+            </div>
+
+            <div class="form-group">
+              <label for="message">ご要望・ご質問</label>
+              <textarea id="message" name="message" class="form-control" placeholder="プランに関するご質問、特別なご要望などがあればご記入ください。"></textarea>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 8px;">
+              <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer;">
+                <input type="checkbox" name="privacy" required style="margin-top: 3px; accent-color: var(--accent-secondary); width: 15px; height: 15px; flex-shrink: 0;">
+                <span style="font-size: 0.82rem; color: var(--text-secondary);">
+                  <a href="#" style="color: var(--accent-secondary);">プライバシーポリシー</a>に同意の上、送信します
+                  <span class="required">*</span>
+                </span>
+              </label>
+            </div>
+
+            <div style="margin-top: 24px;">
+              <button type="submit" class="btn btn-gold" style="width: 100%; justify-content: center; padding: 17px; font-size: 0.95rem; letter-spacing: 0.1em;">
+                予約リクエストを送信する &rarr;
+              </button>
+            </div>
+
+            <p style="text-align: center; font-size: 0.78rem; color: var(--text-muted); margin-top: 16px;">
+              送信後、3営業日以内にスタッフよりご連絡いたします。
+            </p>
+
+            <div id="form-message" class="form-message"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Access Section -->
+  <section class="section" style="background: var(--bg-secondary); padding: 100px 0;">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="section-label">Access</p>
+        <h2 class="section-title">アクセス<span class="accent">情報</span></h2>
+      </div>
+      <div class="access-grid">
+        <div class="access-map reveal-left">
+          &#127757;
+        </div>
+        <div class="access-info reveal-right">
+          <div class="access-route">
+            <h4>&#127979; 施設住所</h4>
+            <p>〒000-0000<br>〇〇県〇〇市〇〇（住所をご記入ください）</p>
+          </div>
+          <div class="access-route">
+            <h4>&#128652; お車でお越しの場合</h4>
+            <p>〇〇IC より車で約20分。無料駐車場（50台）完備。カーナビご利用の際は「MIDORI RETREAT」でご検索ください。</p>
+          </div>
+          <div class="access-route">
+            <h4>&#128647; 電車・バスでお越しの場合</h4>
+            <p>〇〇線「〇〇駅」より無料シャトルバス（要事前予約）。1日4便運行。ご予約の際にお申し付けください。</p>
+          </div>
+          <div class="access-route">
+            <h4>&#128197; 営業時間・チェックイン</h4>
+            <p>フロント：8:00〜21:00<br>チェックイン：13:00〜 / チェックアウト：〜11:00<br>メディカルセンター：9:00〜17:00（要予約）</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="nav-logo-main">MIDORI RETREAT</span>
+          </a>
+          <p class="footer-tagline">心と体を整える、森のリトリート</p>
+          <p>自然の中で健康診断と宿泊体験を提供する、新しいウェルネス施設です。</p>
+        </div>
+        <div class="footer-nav">
+          <h4>施設情報</h4>
+          <ul>
+            <li><a href="about.html">施設案内</a></li>
+            <li><a href="about.html">客室</a></li>
+            <li><a href="about.html">医療設備</a></li>
+            <li><a href="about.html">アクセス</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>ご利用案内</h4>
+          <ul>
+            <li><a href="service.html">プラン一覧</a></li>
+            <li><a href="contact.html">ご予約</a></li>
+            <li><a href="#">よくあるご質問</a></li>
+            <li><a href="#">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 MIDORI RETREAT. All Rights Reserved.</p>
+        <p>自然の中で、あなたらしさを取り戻す。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top Button -->
+  <button id="scroll-top" aria-label="ページトップへ">&#8679;</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
